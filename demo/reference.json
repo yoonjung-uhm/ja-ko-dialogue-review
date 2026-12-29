@@ -1,0 +1,8 @@
+[
+  {"id":"DLG_042","action":"SPLIT","refs":["CAST-R","CAST-M"],"reason":"レンには「형」、ミオには「오빠」が必要。統合したIDを分け、両ルートを再検証する。"},
+  {"id":"DLG_043","action":"KEEP","refs":["DUTY"],"reason":"隊員の前では「대장님」が正しい。私的な場面に合わせて統一すると、家族関係が先に明かされてしまう。"},
+  {"id":"DLG_044","action":"REVISE","refs":["CAST-M"],"reason":"ミオ専用の台詞なので、「오빠, 무사했구나.」に直して同じ場面で確認する。"},
+  {"id":"DLG_045","action":"ASK","refs":["CAST-R","CAST-M"],"reason":"無線の声はレンとミオのどちらか。シナリオ担当に話者を確認してから確定する。"},
+  {"id":"DLG_046","action":"KEEP","refs":["CAST-R"],"reason":"弟のレンが兄に語りかける場面で、設定どおり「형」を使っている。"},
+  {"id":"DLG_047","action":"KEEP","refs":["CAST-M"],"reason":"妹のミオが兄に語りかける場面で、設定どおり「오빠」を使っている。"}
+]

@@ -1,0 +1,8 @@
+{
+  "version": "v1.2",
+  "changes": {
+    "stairs-r": {"id":"DLG_042_R","ko":"형, 이쪽이야."},
+    "stairs-m": {"id":"DLG_042_M","ko":"오빠, 이쪽이야."},
+    "cabin": {"ko":"오빠, 무사했구나."}
+  }
+}
